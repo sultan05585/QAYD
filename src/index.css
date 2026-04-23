@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    direction: rtl;
+    @apply font-['Inter'] scroll-smooth;
+  }
+  body {
+    @apply bg-white text-gray-900;
+  }
+}
+
+@layer components {
+  .btn-premium {
+    @apply px-8 py-3.5 rounded-lg font-semibold transition-all duration-300 ease-out;
+  }
+  .btn-primary {
+    @apply btn-premium bg-gold-primary text-white hover:bg-gold-dark shadow-premium hover:shadow-premium-lg hover:translate-y-[-2px];
+  }
+  .btn-secondary {
+    @apply btn-premium bg-white text-gold-primary border-2 border-gold-primary hover:bg-gold-light hover:shadow-premium;
+  }
+  .btn-outline {
+    @apply btn-premium border-2 border-gray-300 text-gray-700 hover:border-gray-400 hover:bg-gray-50;
+  }
+  .card-premium {
+    @apply bg-white rounded-2xl p-8 shadow-premium hover:shadow-premium-lg transition-all duration-300;
+  }
+  .section-padding {
+    @apply py-20 lg:py-28 px-4 md:px-6;
+  }
+  .heading-title {
+    @apply text-4xl lg:text-5xl font-bold text-gray-900 leading-tight;
+  }
+  .heading-subtitle {
+    @apply text-xl lg:text-2xl text-gray-600 leading-relaxed mt-4;
+  }
+}
